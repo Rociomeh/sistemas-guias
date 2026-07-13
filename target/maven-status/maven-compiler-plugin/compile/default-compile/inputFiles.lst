@@ -1,0 +1,10 @@
+/Users/rocio/Desktop/sistema-guias-asincrono/src/main/java/com/empresa/guias/GuiasApplication.java
+/Users/rocio/Desktop/sistema-guias-asincrono/src/main/java/com/empresa/guias/config/AwsConfig.java
+/Users/rocio/Desktop/sistema-guias-asincrono/src/main/java/com/empresa/guias/config/RabbitMQConfig.java
+/Users/rocio/Desktop/sistema-guias-asincrono/src/main/java/com/empresa/guias/config/SecurityConfig.java
+/Users/rocio/Desktop/sistema-guias-asincrono/src/main/java/com/empresa/guias/controller/GuiaController.java
+/Users/rocio/Desktop/sistema-guias-asincrono/src/main/java/com/empresa/guias/model/GuiaDespacho.java
+/Users/rocio/Desktop/sistema-guias-asincrono/src/main/java/com/empresa/guias/repository/GuiaDespachoRepository.java
+/Users/rocio/Desktop/sistema-guias-asincrono/src/main/java/com/empresa/guias/service/GuiaConsumer.java
+/Users/rocio/Desktop/sistema-guias-asincrono/src/main/java/com/empresa/guias/service/GuiaProducer.java
+/Users/rocio/Desktop/sistema-guias-asincrono/src/main/java/com/empresa/guias/service/S3Service.java

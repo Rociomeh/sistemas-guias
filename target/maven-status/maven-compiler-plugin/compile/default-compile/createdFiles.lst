@@ -1,0 +1,10 @@
+com/empresa/guias/service/GuiaProducer.class
+com/empresa/guias/repository/GuiaDespachoRepository.class
+com/empresa/guias/service/S3Service.class
+com/empresa/guias/controller/GuiaController.class
+com/empresa/guias/config/SecurityConfig.class
+com/empresa/guias/GuiasApplication.class
+com/empresa/guias/config/RabbitMQConfig.class
+com/empresa/guias/model/GuiaDespacho.class
+com/empresa/guias/config/AwsConfig.class
+com/empresa/guias/service/GuiaConsumer.class
